@@ -2,7 +2,7 @@
 
 This repository consists of 4 folders, each consisting of 12 participants' data.
 
-## Questions
+### Questions
 unix_timestamps - in milliseconds
 
  Folder - $Questions$: participants answer about 3 questions asked
@@ -18,7 +18,9 @@ unix_timestamps - in milliseconds
      "submit" when a person was submitting a pop-up question (1) and (2)
    6) The file also consists of "suggestion_text" - the exact content of the pop-up.
         
-##  Outputdata:
+###  Outputdata:
+This folder contains data from an eye tracker. 
+
 
 4) sessions:
 5) merged:
